@@ -1,0 +1,13 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mac OS hidden files
+.DS_Store
+
+# PRO2SCAN outputs and test files
+*_results/
+*.pdb
+*.pml
+*.cmd
